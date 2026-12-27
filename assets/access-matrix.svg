@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d" font-family="DejaVu Sans,Arial,sans-serif">
+<title id="t">Departmental access validation matrix</title>
+<desc id="d">HR, Finance and IT each had read/write access to their own department and were denied access to the other two. Nine of nine access results matched expectations; three separate temporary write and cleanup checks passed.</desc>
+<rect width="1200" height="640" rx="28" fill="#061626"/>
+<text x="46" y="52" font-size="17" font-weight="bold" letter-spacing="2" fill="#6debf5">ENGINEERING IDENTITY / ACCESS CONTROL</text>
+<text x="46" y="98" font-size="36" font-weight="bold" fill="#f1faff">Not everyone gets the keys.</text>
+<text x="46" y="130" font-size="18" fill="#bad3df">Three representative employee sessions · direct SMB access</text>
+<g font-size="20" font-weight="bold" fill="#e4f6ff" text-anchor="middle">
+<text x="433" y="184">HR share</text><text x="700" y="184">Finance share</text><text x="967" y="184">IT share</text>
+</g>
+<g font-size="20" font-weight="bold" fill="#e4f6ff">
+<text x="46" y="250">HR user</text><text x="46" y="346">Finance user</text><text x="46" y="442">IT user</text>
+</g>
+<g stroke-width="2">
+<rect x="310" y="203" width="246" height="83" rx="13" fill="#124637" stroke="#69e4bb"/>
+<rect x="577" y="203" width="246" height="83" rx="13" fill="#342a35" stroke="#c9949f"/>
+<rect x="844" y="203" width="246" height="83" rx="13" fill="#342a35" stroke="#c9949f"/>
+<rect x="310" y="299" width="246" height="83" rx="13" fill="#342a35" stroke="#c9949f"/>
+<rect x="577" y="299" width="246" height="83" rx="13" fill="#124637" stroke="#69e4bb"/>
+<rect x="844" y="299" width="246" height="83" rx="13" fill="#342a35" stroke="#c9949f"/>
+<rect x="310" y="395" width="246" height="83" rx="13" fill="#342a35" stroke="#c9949f"/>
+<rect x="577" y="395" width="246" height="83" rx="13" fill="#342a35" stroke="#c9949f"/>
+<rect x="844" y="395" width="246" height="83" rx="13" fill="#124637" stroke="#69e4bb"/>
+</g>
+<g text-anchor="middle" font-size="20" font-weight="bold">
+<g fill="#b5ffe3">
+<text x="433" y="238">ALLOWED</text><text x="700" y="334">ALLOWED</text><text x="967" y="430">ALLOWED</text>
+</g>
+<g font-size="15" fill="#d0fce9" font-weight="normal">
+<text x="433" y="261">Read/write verified</text><text x="700" y="357">Read/write verified</text><text x="967" y="453">Read/write verified</text>
+</g>
+<g fill="#ffced2">
+<text x="700" y="252">DENIED</text><text x="967" y="252">DENIED</text><text x="433" y="348">DENIED</text><text x="967" y="348">DENIED</text><text x="433" y="444">DENIED</text><text x="700" y="444">DENIED</text>
+</g>
+</g>
+<rect x="46" y="509" width="1044" height="74" rx="14" fill="#0f2f43" stroke="#234e62"/>
+<g text-anchor="middle">
+<text x="220" y="542" font-size="26" font-weight="bold" fill="#8df0c9">9/9</text><text x="220" y="564" font-size="15" fill="#d0e5ef">expected outcomes</text>
+<text x="568" y="542" font-size="26" font-weight="bold" fill="#8df0c9">3</text><text x="568" y="564" font-size="15" fill="#d0e5ef">own-share allows</text>
+<text x="916" y="542" font-size="26" font-weight="bold" fill="#ffced2">6</text><text x="916" y="564" font-size="15" fill="#d0e5ef">expected denials</text>
+</g>
+<path d="M394 522V570M742 522V570" stroke="#37617b" stroke-width="2"/>
+<text x="46" y="617" font-size="15" fill="#b1cbd9">Scope: one representative per department. Denied access is an expected successful control.</text>
+</svg>
